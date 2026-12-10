@@ -1,0 +1,8 @@
+pandas
+numpy
+xgboost
+scikit-learn
+kagglehub
+joblib
+PyQt5
+matplotlib

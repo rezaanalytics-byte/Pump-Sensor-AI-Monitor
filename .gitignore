@@ -1,0 +1,14 @@
+# داده‌ها و مدل‌ها (حجم بالا)
+data/
+models/
+*.joblib
+
+# فایل‌های سیستمی
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# محیط مجازی (اختیاری)
+venv/
+env/
