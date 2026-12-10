@@ -1,4 +1,4 @@
-# 🔧 سیستم هوشمند پایش پمپ (Pump Sensor AI Monitor)
+<img width="748" height="451" alt="image" src="https://github.com/user-attachments/assets/211b7204-e095-4a6e-9f2f-d76809b73ec5" /># 🔧 سیستم هوشمند پایش پمپ (Pump Sensor AI Monitor)
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-Latest-green.svg)](https://xgboost.readthedocs.io/)
@@ -119,7 +119,8 @@ AUC: 1.0000
 
 رابط کاربری
 
-<img width="576" height="465" alt="image" src="https://github.com/user-attachments/assets/44dde80d-316d-4228-aa31-5df62b536aba" />
+<img width="748" height="451" alt="image" src="https://github.com/user-attachments/assets/4af5706d-b259-42a8-bb82-c5c53306aede" />
+
 
 
 
