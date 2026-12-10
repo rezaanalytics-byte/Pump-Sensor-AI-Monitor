@@ -115,11 +115,12 @@ Accuracy: 99.70%
 F1-Score: 0.9778
 AUC: 1.0000
 
-📸 تصاویر
+## 📸 تصاویر
 
-رابط کاربری
+### نمای کلی برنامه:
+![Pump Monitor UI](https://github.com/user-attachments/assets/5237551a-fc75-4dcc-8f03-ca383a0b261f)
 
-<img width="576" height="465" alt="image" src="https://github.com/user-attachments/assets/5237551a-fc75-4dcc-8f03-ca383a0b261f" />
+
 
 
 
