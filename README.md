@@ -119,8 +119,23 @@ AUC: 1.0000
 
 رابط کاربری
 
-<img width="748" height="451" alt="image" src="https://github.com/user-attachments/assets/4af5706d-b259-42a8-bb82-c5c53306aede" />
+<img width="576" height="465" alt="image" src="https://github.com/user-attachments/assets/65f64f14-0f0a-4d01-850d-8e30a2b7bd27" />
 
+
+🤝 مشارکت
+مشارکت‌ها همیشه خوش‌آمد هستند! اگر ایده یا پیشنهادی دارید، لطفاً یک Issue باز کنید یا Pull Request بفرستید.
+
+
+📄 مجوز
+این پروژه تحت مجوز MIT منتشر شده است. برای جزئیات بیشتر به فایل LICENSE مراجعه کنید.
+👨‍💻 نویسنده
+Reza 
+GitHub: @rezamousavi1
+
+
+🙏 قدردانی
+دیتاست: Pump Sensor Data از Kaggle
+کتابخانه‌ها: XGBoost, scikit-learn, PyQt5
 
 
 
