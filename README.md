@@ -119,8 +119,8 @@ AUC: 1.0000
 
 رابط کاربری
 
+<img width="576" height="465" alt="image" src="https://github.com/user-attachments/assets/5237551a-fc75-4dcc-8f03-ca383a0b261f" />
 
-<img width="576" height="465" alt="image" src="https://github.com/user-attachments/assets/65f64f14-0f0a-4d01-850d-8e30a2b7bd27" />
 
 
 🤝 مشارکت
