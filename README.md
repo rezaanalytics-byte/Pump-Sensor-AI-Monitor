@@ -1,4 +1,4 @@
-<img width="748" height="451" alt="image" src="https://github.com/user-attachments/assets/211b7204-e095-4a6e-9f2f-d76809b73ec5" /># 🔧 سیستم هوشمند پایش پمپ (Pump Sensor AI Monitor)
+🔧 سیستم هوشمند پایش پمپ (Pump Sensor AI Monitor)
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-Latest-green.svg)](https://xgboost.readthedocs.io/)
@@ -119,6 +119,7 @@ AUC: 1.0000
 
 رابط کاربری
 
+
 <img width="576" height="465" alt="image" src="https://github.com/user-attachments/assets/65f64f14-0f0a-4d01-850d-8e30a2b7bd27" />
 
 
@@ -127,8 +128,11 @@ AUC: 1.0000
 
 
 📄 مجوز
-این پروژه تحت مجوز MIT منتشر شده است. برای جزئیات بیشتر به فایل LICENSE مراجعه کنید.
+این پروژه تحت مجوز MIT منتشر شده است. برای جزئیات بیشتر به فایل  LICENSE مراجعه کنید.
+
+
 👨‍💻 نویسنده
+
 Reza 
 GitHub: @rezamousavi1
 
